@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bilal Shaikh – Full Stack & React Native Developer</title>
+<meta name="description" content="Bilal Shaikh is a full stack and React Native developer building web and mobile apps. Also works in Python and C++.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#ffffff;--ink:#12161c;--muted:#566070;--line:#dde1e8;
+  --accent:#2a55f5;--accent-ink:#ffffff;--mark:#ffd24a;--code-bg:#12161c;--code-ink:#e6e9ef;
+  --head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1116;--surface:#161b22;--ink:#eef1f6;--muted:#9aa4b4;--line:#262d38;
+    --accent:#7f9bff;--accent-ink:#0e1116;--mark:#ffd24a;--code-bg:#0a0d12;--code-ink:#e6e9ef;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1116;--surface:#161b22;--ink:#eef1f6;--muted:#9aa4b4;--line:#262d38;
+  --accent:#7f9bff;--accent-ink:#0e1116;--mark:#ffd24a;--code-bg:#0a0d12;--code-ink:#e6e9ef;color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{font:800 1.15rem var(--head);text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;align-items:center;gap:22px;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+#theme{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;font:500 .85rem var(--body);cursor:pointer}
+section{padding:88px 0 0}
+h1,h2,h3{font-family:var(--head);margin:0;letter-spacing:-.02em;line-height:1.08}
+h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;max-width:14ch}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);font-weight:700;margin-bottom:32px}
+h3{font-size:1.3rem;font-weight:700;line-height:1.2}
+.hero{padding-top:72px;display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:46ch;margin:24px 0 32px}
+mark{background:linear-gradient(transparent 58%,var(--mark) 58%);color:inherit;padding:0 .08em}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--ink);border-color:var(--line)}
+.btn:hover{transform:translateY(-2px)}
+.btn{transition:transform .15s}
+.term{background:var(--code-bg);color:var(--code-ink);border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
+.tabs{display:flex;gap:4px;padding:10px 10px 0;background:rgba(255,255,255,.05);overflow-x:auto}
+.tabs button{background:none;border:0;color:#9aa4b4;padding:9px 14px;font:500 .9rem var(--body);cursor:pointer;border-radius:8px 8px 0 0;white-space:nowrap}
+.tabs button[aria-selected="true"]{background:var(--code-bg);color:#fff}
+pre{margin:0;padding:22px;font:400 .92rem/1.7 ui-monospace,"SF Mono",Menlo,Consolas,monospace;overflow-x:auto;min-height:230px;tab-size:2}
+.k{color:#8fa7ff}.s{color:#9ee0a5}.c{color:#7a8596}.f{color:#ffd24a}
+.about{display:grid;grid-template-columns:1fr 1.3fr;gap:48px}
+.about p{margin:0 0 16px;color:var(--muted);max-width:62ch}
+.about p:first-child{color:var(--ink);font-size:1.2rem}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--line)}
+.facts div{padding:18px 0;border-bottom:1px solid var(--line)}
+.facts b{display:block;font:700 1.9rem var(--head)}
+.facts span{color:var(--muted);font-size:.92rem}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px}
+.skill:nth-child(1){border-top:5px solid var(--accent)}
+.skill:nth-child(2){border-top:5px solid var(--mark)}
+.skill:nth-child(3){border-top:5px solid var(--ink)}
+.skill p{color:var(--muted);margin:12px 0 18px;font-size:1rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:.85rem;font-weight:500}
+.proj{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr 1.4fr auto;gap:28px;align-items:start;padding:30px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.row p{margin:0;color:var(--muted)}
+.row .tags{justify-content:flex-end;max-width:240px}
+.row:hover h3{color:var(--accent)}
+.edu{display:grid;grid-template-columns:1fr 1.3fr;gap:48px}
+.edu p{margin:0;color:var(--muted)}
+.contact{padding-bottom:96px}
+.big{display:inline-block;font:800 clamp(1.6rem,5vw,3.4rem) var(--head);letter-spacing:-.02em;text-decoration:none;border-bottom:4px solid var(--mark);word-break:break-all}
+.big:hover{color:var(--accent)}
+.links{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px;font-weight:600}
+footer{border-top:1px solid var(--line);padding:24px 0 32px;color:var(--muted);font-size:.9rem}
+@media (max-width:820px){
+  .hero,.about,.edu{grid-template-columns:1fr;gap:32px}
+  .skills{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr;gap:12px}
+  .row .tags{justify-content:flex-start;max-width:none}
+  nav a{display:none}
+  section{padding-top:64px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero>*{animation:rise .7s both}
+  .hero>*:nth-child(2){animation-delay:.15s}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Bilal Shaikh</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Switch colour theme">Theme</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Full stack and React Native developer.</h1>
+      <p class="lead">I’m Bilal. I build web apps and mobile apps for iOS and Android with React Native, from the database to the screen. I also work in Python and C++.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="#skills">What I do</a>
+      </div>
+    </div>
+    <div class="term" aria-label="Code samples">
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" data-t="web">Web</button>
+        <button role="tab" aria-selected="false" data-t="app">Mobile</button>
+        <button role="tab" aria-selected="false" data-t="py">Python</button>
+        <button role="tab" aria-selected="false" data-t="cpp">C++</button>
+      </div>
+      <pre id="code" tabindex="0"></pre>
+    </div>
+  </div>
+</div>
+
+<section id="about"><div class="wrap about">
+  <div>
+    <h2>About me</h2>
+    <div class="facts">
+      <div><b>React Native</b><span>My stack for iOS and Android apps</span></div>
+      <div><b>Full stack</b><span>Front end, back end and database</span></div>
+    </div>
+  </div>
+  <div>
+    <p>I’m Bilal, a software developer. I like owning the whole product: the API, the database, the interface and the mobile app.</p>
+    <p>I build mobile apps in React Native and web apps across the full stack. Python and C++ are where I practice data structures, algorithms and problem solving.</p>
+    <p>I’m available for freelance projects and collaborations. Email me with what you want to build.</p>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>What I do</h2>
+  <div class="skills">
+    <div class="skill">
+      <h3>Full stack web</h3>
+      <p>Responsive front ends in React with Tailwind CSS or Bootstrap, and Node.js and Express APIs backed by MongoDB or MySQL.</p>
+      <ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>MySQL</li><li>Tailwind CSS</li><li>Bootstrap</li></ul>
+    </div>
+    <div class="skill">
+      <h3>App development</h3>
+      <p>Cross-platform iOS and Android apps built with React Native.</p>
+      <ul class="tags"><li>React Native</li><li>JavaScript</li><li>iOS</li><li>Android</li><li>APIs</li></ul>
+    </div>
+    <div class="skill">
+      <h3>Python &amp; C++</h3>
+      <p>Scripting, automation and data work in Python. Data structures, algorithms and systems thinking in C++.</p>
+      <ul class="tags"><li>Python</li><li>C++</li><li>OOP</li><li>Algorithms</li><li>Git</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Need an app or website built?</h2>
+  <a class="big" href="mailto:bilalshaikhh339@gmail.com">bilalshaikhh339@gmail.com</a>
+  <div class="links">
+    <a href="https://github.com/bilalshaikh33" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/bilal-ul-haq-shaikh-12a6b7363" rel="noopener">LinkedIn</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Bilal Shaikh</div></footer>
+
+<script>
+(function(){
+  var snippets={
+    web:'<span class="c">// REST API endpoint</span>\n<span class="k">app</span>.<span class="f">get</span>(<span class="s">"/api/projects"</span>, <span class="k">async</span> (req, res) =&gt; {\n  <span class="k">const</span> rows = <span class="k">await</span> db.<span class="f">query</span>(\n    <span class="s">"SELECT * FROM projects"</span>\n  );\n  res.<span class="f">json</span>(rows);\n});',
+    app:'<span class="c">// Mobile screen</span>\n<span class="k">function</span> <span class="f">ProjectList</span>({ items }) {\n  <span class="k">return</span> (\n    &lt;FlatList\n      data={items}\n      renderItem={({ item }) =&gt;\n        &lt;Card title={item.name} /&gt;}\n    /&gt;\n  );\n}',
+    py:'<span class="c"># Automate the boring parts</span>\n<span class="k">from</span> pathlib <span class="k">import</span> Path\n\n<span class="k">def</span> <span class="f">tidy</span>(folder):\n    <span class="k">for</span> f <span class="k">in</span> Path(folder).<span class="f">glob</span>(<span class="s">"*.txt"</span>):\n        f.<span class="f">rename</span>(f.with_suffix(<span class="s">".md"</span>))',
+    cpp:'<span class="c">// Fast and explicit</span>\n<span class="k">#include</span> <span class="s">&lt;vector&gt;</span>\n<span class="k">#include</span> <span class="s">&lt;algorithm&gt;</span>\n\n<span class="k">int</span> <span class="f">main</span>() {\n  std::vector&lt;<span class="k">int</span>&gt; v{5, 2, 9, 1};\n  std::<span class="f">sort</span>(v.<span class="f">begin</span>(), v.<span class="f">end</span>());\n}'
+  };
+  var code=document.getElementById('code'),tabs=document.querySelectorAll('.tabs button');
+  function show(k){code.innerHTML=snippets[k];tabs.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===k)})}
+  tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.t)})});
+  show('web');
+  var root=document.documentElement,btn=document.getElementById('theme');
+  try{var s=localStorage.getItem('theme');if(s)root.setAttribute('data-theme',s)}catch(e){}
+  btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+    var next=dark?'light':'dark';root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
