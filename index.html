@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bilal Shaikh – Full Stack & React Native Developer</title>
+<meta name="claude:search" content="One-page developer portfolio of Bilal Shaikh, a full stack and React Native developer. Shows web and mobile skills and a featured AI Fitness Coach hackathon project with a live demo and code link. Clean layout with light and dark themes.">
 <meta name="description" content="Bilal Shaikh is a full stack and React Native developer building web and mobile apps. Also works in Python and C++.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap">
@@ -82,6 +83,12 @@ pre{margin:0;padding:22px;font:400 .92rem/1.7 ui-monospace,"SF Mono",Menlo,Conso
 .row:hover h3{color:var(--accent)}
 .edu{display:grid;grid-template-columns:1fr 1.3fr;gap:48px}
 .edu p{margin:0;color:var(--muted)}
+.feat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,36px);max-width:760px}
+.kicker{margin:0 0 10px;font-weight:600;font-size:.85rem;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
+.feat .d{color:var(--muted);margin:14px 0 18px;max-width:56ch}
+.feat .btns{margin:24px 0 20px}
+.note{display:flex;gap:12px;align-items:flex-start;margin:0;padding:14px 16px;border-radius:12px;background:var(--bg);border:1px dashed var(--line);font-size:.93rem;color:var(--muted)}
+.dot{flex:none;width:10px;height:10px;margin-top:8px;border-radius:50%;background:var(--mark)}
 .contact{padding-bottom:96px}
 .big{display:inline-block;font:800 clamp(1.6rem,5vw,3.4rem) var(--head);letter-spacing:-.02em;text-decoration:none;border-bottom:4px solid var(--mark);word-break:break-all}
 .big:hover{color:var(--accent)}
@@ -108,7 +115,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 32px;color:var(--muted);f
   <div class="wrap">
     <a class="logo" href="#top">Bilal Shaikh</a>
     <nav aria-label="Main">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Project</a><a href="#contact">Contact</a>
       <button id="theme" type="button" aria-label="Switch colour theme">Theme</button>
     </nav>
   </div>
@@ -171,6 +178,21 @@ footer{border-top:1px solid var(--line);padding:24px 0 32px;color:var(--muted);f
       <ul class="tags"><li>Python</li><li>C++</li><li>OOP</li><li>Algorithms</li><li>Git</li></ul>
     </div>
   </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Featured project</h2>
+  <article class="feat">
+    <p class="kicker">Hackathon project</p>
+    <h3>AI Fitness Coach</h3>
+    <p class="d">An AI-powered fitness web app that creates personalized diet plans and workouts and tracks your progress. I built it at a hackathon and received a certificate. It’s deployed and live, so you can try it yourself.</p>
+    <ul class="tags"><li>Hackathon certificate</li><li>AI</li><li>Diet plans</li><li>Workouts</li><li>Progress tracking</li></ul>
+    <div class="btns">
+      <a class="btn primary" href="https://ai-fitness-coach-ae92.onrender.com/" target="_blank" rel="noopener">Open live demo</a>
+      <a class="btn ghost" href="https://github.com/BilalShaikh33/smit-hackathon" target="_blank" rel="noopener">View code on GitHub</a>
+    </div>
+    <p class="note" role="note"><span class="dot" aria-hidden="true"></span><span>The demo runs on free hosting. If it takes about 30 seconds to load the first time, it’s waking up, not broken. Give it a moment and it will open.</span></p>
+  </article>
 </div></section>
 
 <section id="contact" class="contact"><div class="wrap">
